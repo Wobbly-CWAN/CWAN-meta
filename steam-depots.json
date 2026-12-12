@@ -7,5 +7,35 @@
       "1211023": "4367422623285986484"
     },
     "saveIsolation": true
+  },
+  {
+    "version": "1.1.0.0",
+    "buildHash": "da559f1fbad",
+    "steamBuildId": 24987378,
+    "depots": {
+      "1211023": "7435321304148525401"
+    },
+    "saveIsolation": true,
+    "date": "2026-08-28"
+  },
+  {
+    "version": "1.0.0.3",
+    "buildHash": "90b24f2ba1",
+    "steamBuildId": 20239974,
+    "depots": {
+      "1211023": "8267343272668436891"
+    },
+    "saveIsolation": true,
+    "date": "2025-10-03"
+  },
+  {
+    "version": "0.9.6.5",
+    "buildHash": "7b67a5e88b",
+    "steamBuildId": 16985452,
+    "depots": {
+      "1211023": "2306889510541484343"
+    },
+    "saveIsolation": true,
+    "date": "2025-01-13"
   }
 ]
