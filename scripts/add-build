@@ -53,9 +53,10 @@ if [ -z "$from_dir" ]; then
     dd="$work/dd/DepotDownloader"; chmod +x "$dd"
   fi
   printf 'version.txt\nWobbly Life_Data/Managed/Game.dll\n' > "$work/files.txt"
-  # QR login only; nothing is remembered
-  "$dd" -app "$APP" -depot "$DEPOT" -manifest "$manifest" -os windows \
-        -dir "$work/game" -filelist "$work/files.txt" -qr
+  # QR login only. DepotDownloader still saves the login token in .NET isolated storage
+  # under $HOME/.local/share, so it runs with HOME in $work, which the trap deletes.
+  HOME="$work" env -u XDG_DATA_HOME "$dd" -app "$APP" -depot "$DEPOT" -manifest "$manifest" -os windows \
+        -dir "$work/game" -filelist "$work/files.txt" -qr < /dev/null
   from_dir="$work/game"
 fi
 
