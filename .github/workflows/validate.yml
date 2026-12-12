@@ -14,13 +14,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - name: Get netkan
-        run: |
-          curl -fsSL -o netkan https://github.com/Wobbly-CWAN/CKAN/releases/latest/download/netkan-linux-x64
-          chmod +x netkan
-      - name: Validate changed ckans
+      - name: List changed ckans
+        id: changed
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
           if [ -z "$BASE" ] || [ "$BASE" = 0000000000000000000000000000000000000000 ]; then
@@ -28,6 +24,17 @@ jobs:
           fi
           git diff --name-only --no-renames --diff-filter=AM "$BASE" "$GITHUB_SHA" -- '*.ckan' > changed.txt
           cat changed.txt
+          if [ -s changed.txt ]; then echo "any=true" >> "$GITHUB_OUTPUT"; else echo "any=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Get netkan
+        if: steps.changed.outputs.any == 'true'
+        run: |
+          curl -fsSL -o netkan https://github.com/Wobbly-CWAN/CKAN/releases/latest/download/netkan-linux-x64
+          chmod +x netkan
+      - name: Validate changed ckans
+        if: steps.changed.outputs.any == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
           fail=0
           while IFS= read -r f; do
             [ -n "$f" ] || continue
