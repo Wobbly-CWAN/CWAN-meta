@@ -1,0 +1,99 @@
+#!/usr/bin/env bash
+# Add a Wobbly Life build to steam-depots.json, so CWAN can offer a modded copy of it.
+#
+#   scripts/add-build <manifest-id> [--build-id <steam build id>] [--date YYYY-MM-DD]
+#   scripts/add-build <manifest-id> --from-dir <game folder> [...]
+#
+# Copy manifest ids by hand from SteamDB's history of depot 1211023 (no scraping).
+# The script downloads only version.txt and Game.dll of that manifest with DepotDownloader,
+# logging in by QR code (scan it with the Steam app), then:
+#   - reads the version and build hash from version.txt
+#   - checks Game.dll for SaveGameManager.GetPersistentSavePath, the method ModdingToolkit
+#     patches to keep a copy's saves apart. Builds without it get "saveIsolation": false
+#     and CWAN never offers them.
+# With --from-dir it reads those two files from a game folder instead of downloading.
+# Review the diff, then commit and push steam-depots.json.
+set -euo pipefail
+
+APP=1211020
+DEPOT=1211023
+DD_VERSION=3.4.0
+DD_SHA256_LINUX=a999dec66b4850fc961bd50366696d23c2d0fad7b18790e6a5647b2f19097a53
+
+here=$(cd "$(dirname "$0")/.." && pwd)
+json="$here/steam-depots.json"
+
+usage() { sed -n '2,17p' "$0" | sed 's/^# \{0,1\}//'; exit 2; }
+
+[ $# -ge 1 ] || usage
+manifest=$1; shift
+case "$manifest" in ''|*[!0-9]*) echo "manifest id must be a number" >&2; exit 2;; esac
+build_id=""; date=""; from_dir=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --build-id) build_id=$2; shift 2;;
+    --date)     date=$2; shift 2;;
+    --from-dir) from_dir=$2; shift 2;;
+    *) usage;;
+  esac
+done
+case "$build_id" in *[!0-9]*) echo "build id must be a number" >&2; exit 2;; esac
+
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+
+if [ -z "$from_dir" ]; then
+  dd="${DEPOTDOWNLOADER:-$HOME/.local/share/CWAN/tools/DepotDownloader-$DD_VERSION/DepotDownloader}"
+  if [ ! -x "$dd" ]; then
+    echo "Fetching DepotDownloader $DD_VERSION..."
+    curl -fsSL -o "$work/dd.zip" \
+      "https://github.com/SteamRE/DepotDownloader/releases/download/DepotDownloader_$DD_VERSION/DepotDownloader-linux-x64.zip"
+    echo "$DD_SHA256_LINUX  $work/dd.zip" | sha256sum -c --quiet
+    mkdir -p "$work/dd" && unzip -q "$work/dd.zip" -d "$work/dd"
+    dd="$work/dd/DepotDownloader"; chmod +x "$dd"
+  fi
+  printf 'version.txt\nWobbly Life_Data/Managed/Game.dll\n' > "$work/files.txt"
+  # QR login only; nothing is remembered
+  "$dd" -app "$APP" -depot "$DEPOT" -manifest "$manifest" -os windows \
+        -dir "$work/game" -filelist "$work/files.txt" -qr
+  from_dir="$work/game"
+fi
+
+python3 -I - "$json" "$from_dir" "$manifest" "$build_id" "$date" "$DEPOT" <<'EOF'
+import json, os, re, sys
+json_path, game, manifest, build_id, date, depot = sys.argv[1:]
+with open(os.path.join(game, 'version.txt'), encoding='utf-8') as f:
+    m = re.match(r'^[A-Z0-9]+_(\d+(?:\.\d+){1,3})-([0-9a-f]+)\s*$', f.read().strip() + '\n')
+if not m:
+    sys.exit('version.txt is not in the expected form')
+version, build_hash = m.groups()
+with open(os.path.join(game, 'Wobbly Life_Data', 'Managed', 'Game.dll'), 'rb') as f:
+    dll = f.read()
+# Names in the assembly's metadata string heap are null-terminated UTF-8, and a name can
+# be stored as the tail of a longer one (SaveGameManager inside ComputerSaveGameManager).
+# A false yes is safe: ModdingToolkit quits the game if it can't redirect the saves.
+save_isolation = b'SaveGameManager\0' in dll and b'\0GetPersistentSavePath\0' in dll
+entry = {'version': version, 'buildHash': build_hash}
+if build_id:
+    entry['steamBuildId'] = int(build_id)
+entry['depots'] = {depot: manifest}
+entry['saveIsolation'] = save_isolation
+if date:
+    entry['date'] = date
+builds = []
+if os.path.exists(json_path):
+    with open(json_path, encoding='utf-8') as f:
+        builds = json.load(f)
+# Keyed by manifest id: the same manifest is the same build
+builds = [b for b in builds if b.get('depots', {}).get(depot) != manifest]
+builds.append(entry)
+def key(b):
+    return tuple(int(p) for p in b['version'].split('.'))
+builds.sort(key=key, reverse=True)
+with open(json_path, 'w', encoding='utf-8') as f:
+    json.dump(builds, f, indent=2)
+    f.write('\n')
+print(json.dumps(entry, indent=2))
+if not save_isolation:
+    print('This build has no SaveGameManager.GetPersistentSavePath: CWAN will not offer it.')
+EOF
