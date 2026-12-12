@@ -1,6 +1,6 @@
 # CWAN-meta
 
-This repository holds the generated metadata (`.ckan` files) for the Wobbly Life mod ecosystem (CWAN), a fork of CKAN.
+This repository holds the generated metadata (`.ckan` files) for the Wobbly Life mod ecosystem (CWAN). The format is CKAN's.
 
 **Please do not make pull requests.** Every file here is written by a bot from the specs in [CWAN-NetKAN](https://github.com/Wobbly-CWAN/CWAN-NetKAN). Hand edits get overwritten.
 
