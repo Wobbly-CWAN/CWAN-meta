@@ -1,0 +1,38 @@
+name: Validate ckans
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Get netkan
+        run: |
+          curl -fsSL -o netkan https://github.com/Wobbly-CWAN/CKAN/releases/latest/download/netkan-linux-x64
+          chmod +x netkan
+      - name: Validate changed ckans
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -z "$BASE" ] || [ "$BASE" = 0000000000000000000000000000000000000000 ]; then
+            BASE=$(git hash-object -t tree /dev/null)
+          fi
+          git diff --name-only --diff-filter=AM "$BASE" "$GITHUB_SHA" -- '*.ckan' > changed.txt
+          cat changed.txt
+          fail=0
+          while IFS= read -r f; do
+            [ -n "$f" ] || continue
+            echo "::group::$f"
+            ./netkan --game WobblyLife --github-token "$GITHUB_TOKEN" --validate-ckan "$f" || { echo "::error file=$f::validation failed"; fail=1; }
+            echo "::endgroup::"
+          done < changed.txt
+          exit $fail

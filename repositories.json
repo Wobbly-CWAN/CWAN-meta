@@ -1,0 +1,9 @@
+{
+    "repositories": [
+        {
+            "name":      "WobblyLife-default",
+            "uri":       "https://github.com/Wobbly-CWAN/CWAN-meta/archive/main.tar.gz",
+            "x_comment": "Well-known default CWAN metadata repository for Wobbly Life"
+        }
+    ]
+}
