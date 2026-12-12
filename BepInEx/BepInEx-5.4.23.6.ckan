@@ -1,0 +1,57 @@
+{
+    "spec_version": "v1.24",
+    "identifier": "BepInEx",
+    "name": "BepInEx",
+    "abstract": "Modloader for Unity games (BepInEx 5, Mono)",
+    "author": "BepInEx",
+    "version": "5.4.23.6",
+    "ksp_version": "any",
+    "license": "LGPL-2.1",
+    "resources": {
+        "homepage": "https://github.com/BepInEx/BepInEx",
+        "repository": "https://github.com/BepInEx/BepInEx",
+        "bugtracker": "https://github.com/BepInEx/BepInEx/issues",
+        "manual": "https://github.com/BepInEx/BepInEx/wiki",
+        "discussions": "https://github.com/BepInEx/BepInEx/discussions"
+    },
+    "tags": [
+        "plugin",
+        "library"
+    ],
+    "depends": [
+        {
+            "name": "WobblyLife-Mono"
+        }
+    ],
+    "install": [
+        {
+            "file": "winhttp.dll",
+            "install_to": "GameRoot"
+        },
+        {
+            "file": "doorstop_config.ini",
+            "install_to": "GameRoot"
+        },
+        {
+            "file": ".doorstop_version",
+            "install_to": "GameRoot"
+        },
+        {
+            "find": "BepInEx",
+            "install_to": "GameRoot",
+            "include_only": [
+                "core"
+            ]
+        }
+    ],
+    "download": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip",
+    "download_size": 642076,
+    "download_hash": {
+        "sha1": "4639DE20856D293892472AF778E05C084D33A8C2",
+        "sha256": "6C57A714A892EFB4E9E1FEF63D608A3391F30EC984031C465404E4EE381A0755"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 1801496,
+    "release_date": "2026-10-23T23:52:22Z",
+    "x_generated_by": "netkan"
+}

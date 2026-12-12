@@ -1,0 +1,42 @@
+{
+    "spec_version": 1,
+    "identifier": "BepInEx-ConfigurationManager",
+    "name": "BepInEx Configuration Manager",
+    "abstract": "In-game editor for BepInEx plugin settings",
+    "author": "BepInEx",
+    "version": "19.1",
+    "ksp_version": "any",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/BepInEx/BepInEx.ConfigurationManager",
+        "repository": "https://github.com/BepInEx/BepInEx.ConfigurationManager",
+        "bugtracker": "https://github.com/BepInEx/BepInEx.ConfigurationManager/issues",
+        "manual": "https://github.com/BepInEx/BepInEx.ConfigurationManager/wiki",
+        "discussions": "https://github.com/BepInEx/BepInEx.ConfigurationManager/discussions"
+    },
+    "tags": [
+        "plugin",
+        "config"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        }
+    ],
+    "install": [
+        {
+            "file": "BepInEx/plugins/ConfigurationManager",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/BepInEx/BepInEx.ConfigurationManager/releases/download/v19.1/BepInEx.ConfigurationManager_BepInEx5_v19.1.zip",
+    "download_size": 75086,
+    "download_hash": {
+        "sha1": "F4076E22A8FA45BF97A00B05D8CD163466931BDF",
+        "sha256": "DC10B1E7435DD3E0D32658B3F0F4230DDD71750164963B1095DECA3BC3A98275"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 100717,
+    "release_date": "2026-10-24T00:03:45Z",
+    "x_generated_by": "netkan"
+}
