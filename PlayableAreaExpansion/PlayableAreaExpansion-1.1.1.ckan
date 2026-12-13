@@ -1,0 +1,43 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "PlayableAreaExpansion",
+    "name": "Playable Area Expansion",
+    "abstract": "Moves the island's border far out, so planes stop exploding on it by accident. A higher ceiling and walls out over the open sea.",
+    "author": "Wobbly-CWAN",
+    "version": "1.1.1",
+    "game_version_min": "1.0",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/PlayableAreaExpansion",
+        "repository": "https://github.com/Wobbly-CWAN/PlayableAreaExpansion",
+        "bugtracker": "https://github.com/Wobbly-CWAN/PlayableAreaExpansion/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.4.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "PlayableAreaExpansion",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/PlayableAreaExpansion/releases/download/v1.1.1/PlayableAreaExpansion-1.1.1.zip",
+    "download_size": 24031,
+    "download_hash": {
+        "sha256": "C052EEC12E834E0886C43614D336AEB1F8327A449339F704B30B55C58A29A62D"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 47938,
+    "release_date": "2026-12-13T23:12:43Z",
+    "x_generated_by": "netkan"
+}
