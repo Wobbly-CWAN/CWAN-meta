@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "MultipleHouses",
+    "name": "Multiple Houses",
+    "abstract": "Own more than one house. Each world gets a house limit, counted per area (the island and Space), with fair shares for 2 to 4 players, and you choose which house is home.",
+    "author": "Wobbly-CWAN",
+    "version": "1.0.0",
+    "game_version_min": "1.0",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/MultipleHouses",
+        "repository": "https://github.com/Wobbly-CWAN/MultipleHouses",
+        "bugtracker": "https://github.com/Wobbly-CWAN/MultipleHouses/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.3.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "MultipleHouses",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/MultipleHouses/releases/download/v1.0.0/MultipleHouses-1.0.0.zip",
+    "download_size": 28644,
+    "download_hash": {
+        "sha256": "7FEA4F036C1CB9CC1313E7C540C72F1ADCD1F6763850FED18F31FD42977C2A6E"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 60038,
+    "release_date": "2026-12-13T21:56:53Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
