@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "CheatsMenu",
+    "name": "Cheats Menu",
+    "abstract": "Cheats for free-roam worlds, switched on per world by the host. Infinite money, no job time limits, no knockouts, no drowning, teleport to the map marker, and the arcade's spawn menu, noclip, speed, jump, time and weather.",
+    "author": "Wobbly-CWAN",
+    "version": "0.1.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/CheatsMenu",
+        "repository": "https://github.com/Wobbly-CWAN/CheatsMenu",
+        "bugtracker": "https://github.com/Wobbly-CWAN/CheatsMenu/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.3.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "CheatsMenu",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/CheatsMenu/releases/download/v0.1.0/CheatsMenu-0.1.0.zip",
+    "download_size": 63730,
+    "download_hash": {
+        "sha256": "1E30A7BE08D7837988F313F7CBC67A81F2312F5F64C30B16005C0DF70760E36A"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 139482,
+    "release_date": "2026-12-13T01:29:27Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
