@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "GraphicsOverhaul",
+    "name": "Graphics Overhaul",
+    "abstract": "A new sky and puffy 3D clouds that follow the weather, keeping the game's cartoon look. Lit by the sun and the moon, with warm dawns and dusks. Lighting and colours come next.",
+    "author": "Wobbly-CWAN",
+    "version": "0.1.1",
+    "game_version_min": "1.1",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/GraphicsOverhaul",
+        "repository": "https://github.com/Wobbly-CWAN/GraphicsOverhaul",
+        "bugtracker": "https://github.com/Wobbly-CWAN/GraphicsOverhaul/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.4.3"
+        }
+    ],
+    "install": [
+        {
+            "find": "GraphicsOverhaul",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/GraphicsOverhaul/releases/download/v0.1.1/GraphicsOverhaul-0.1.1.zip",
+    "download_size": 113109,
+    "download_hash": {
+        "sha256": "230DDDC034DB8BBCA5C505FDC41BDB91F0389E532904A8E5DEAE5B8465EFE645"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 195098,
+    "release_date": "2026-12-14T22:46:41Z",
+    "x_cwan_network": "local",
+    "x_generated_by": "netkan"
+}
