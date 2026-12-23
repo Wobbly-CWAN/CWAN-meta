@@ -6,6 +6,8 @@ This repository holds the generated metadata (`.ckan` files) for the Wobbly Life
 
 Layout: `<Identifier>/<Identifier>-<version>.ckan`. `builds.json` lists the known game builds, and `repositories.json` is the well-known repository list the client reads.
 
+`delisted.json` lists the mods that were delisted from the catalog, with the reason (`author` or `harmful`) and the date. Their `.ckan` files are removed.
+
 `steam-depots.json` is the exception to "written by a bot": it lists the game builds CWAN can download from Steam, by depot manifest, to make a modded copy of an older version. Maintainers add entries with `scripts/add-build <manifest id>` (manifest ids from SteamDB's history of depot 1211023). The script downloads only `version.txt` and `Game.dll` of that build, logging in by QR code, and marks whether ModdingToolkit can keep that build's saves apart. CWAN only offers builds where it can.
 
 ## Issues
