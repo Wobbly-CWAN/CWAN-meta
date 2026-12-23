@@ -1,0 +1,48 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "CheatsMenu-IL2CPP",
+    "name": "Cheats Menu",
+    "abstract": "Cheats for free-roam worlds, switched on per world by the host. Infinite money, no job time limits, no knockouts, no drowning, presents, museum artifacts and uncaught fish on the map, easier fishing, disco and arcade games, unlock all shop clothes and vehicles, teleport to the map marker, travel to Space, and the arcade's spawn menu, noclip, speed, jump and time. Weather can't be changed on Game Pass yet.",
+    "author": "Wobbly-CWAN",
+    "version": "0.6.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/CheatsMenu",
+        "repository": "https://github.com/Wobbly-CWAN/CheatsMenu",
+        "bugtracker": "https://github.com/Wobbly-CWAN/CheatsMenu/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.1"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.4.10"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "find": "CheatsMenu",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/CheatsMenu/releases/download/v0.6.0/CheatsMenu-IL2CPP-0.6.0.zip",
+    "download_size": 146173,
+    "download_hash": {
+        "sha256": "2BC5B20BBE43EBC7E89D428CA7E6A1433B66359F444A8BD6C3AF4922D920847A"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 395072,
+    "release_date": "2026-12-23T09:18:16Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}

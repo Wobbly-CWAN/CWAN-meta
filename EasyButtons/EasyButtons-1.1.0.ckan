@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "EasyButtons",
+    "name": "Easy Buttons",
+    "abstract": "Press the red buttons with F (Y on a controller) instead of grabbing them. An outline shows which button F will press. No settings.",
+    "author": "Wobbly-CWAN",
+    "version": "1.1.0",
+    "game_version_min": "0.9",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/EasyButtons",
+        "repository": "https://github.com/Wobbly-CWAN/EasyButtons",
+        "bugtracker": "https://github.com/Wobbly-CWAN/EasyButtons/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.4.8"
+        }
+    ],
+    "install": [
+        {
+            "find": "EasyButtons",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/EasyButtons/releases/download/v1.1.0/EasyButtons-1.1.0.zip",
+    "download_size": 20337,
+    "download_hash": {
+        "sha256": "A57D3763D7100278456738596E7DFA53C136AF53F2BAFD75E8F7F904462BCCDD"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 42004,
+    "release_date": "2026-12-23T15:49:31Z",
+    "x_cwan_network": "local",
+    "x_generated_by": "netkan"
+}
