@@ -43,3 +43,26 @@ jobs:
             echo "::endgroup::"
           done < changed.txt
           exit $fail
+      - name: Check client-version.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f client-version.json ] || exit 0
+          python3 - <<'PY'
+          import json, re, subprocess
+          d = json.load(open("client-version.json", encoding="utf-8"))
+          tag = re.compile(r"v\d+\.\d+\.\d+-cwan\.\d+")
+          def num(t):
+              return [int(n) for n in re.findall(r"\d+", t)]
+          assert d["spec"] == 1, "spec must be 1"
+          assert tag.fullmatch(d["version"]), "version must be a release tag"
+          assert 0 < len(d["whats_new"]) <= 200, "whats_new: 1 to 200 characters"
+          assert d["page"].startswith("https://"), "page must be https"
+          s = d.get("serious")
+          if s is not None:
+              assert tag.fullmatch(s["fixed_in"]), "fixed_in must be a release tag"
+              assert num(s["fixed_in"]) <= num(d["version"]), "fixed_in is newer than version"
+              assert 0 < len(s["problem"]) <= 200, "problem: 1 to 200 characters"
+          subprocess.run(["gh", "release", "view", d["version"], "-R", "Wobbly-CWAN/CWAN"],
+                         check=True, stdout=subprocess.DEVNULL)
+          PY

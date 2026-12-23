@@ -10,6 +10,8 @@ Layout: `<Identifier>/<Identifier>-<version>.ckan`. `builds.json` lists the know
 
 `steam-depots.json` is the exception to "written by a bot": it lists the game builds CWAN can download from Steam, by depot manifest, to make a modded copy of an older version. Maintainers add entries with `scripts/add-build <manifest id>` (manifest ids from SteamDB's history of depot 1211023). The script downloads only `version.txt` and `Game.dll` of that build, logging in by QR code, and marks whether ModdingToolkit can keep that build's saves apart. CWAN only offers builds where it can.
 
+`client-version.json` tells CWAN which version is the newest. Maintainers edit it by hand after a release.
+
 ## Issues
 
 Wrong metadata, a missing version or a bad install: open an issue on [CWAN-NetKAN](https://github.com/Wobbly-CWAN/CWAN-NetKAN/issues).
