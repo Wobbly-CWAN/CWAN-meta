@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "Disasters",
+    "name": "Disasters",
+    "abstract": "Tornados for Wobbly Life: they pull in cars, props and anyone without a roof. Single player and split screen for now. More disasters to come.",
+    "author": "Wobbly-CWAN",
+    "version": "0.1.2",
+    "game_version_min": "0.9",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/Disasters",
+        "repository": "https://github.com/Wobbly-CWAN/Disasters",
+        "bugtracker": "https://github.com/Wobbly-CWAN/Disasters/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.5.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "Disasters",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/Disasters/releases/download/v0.1.2/Disasters-0.1.2.zip",
+    "download_size": 501262,
+    "download_hash": {
+        "sha256": "763CB825CCFBF59F00398204A9DEFF6C3F5BF246241868FC50E7C3EC93478A62"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 763548,
+    "release_date": "2026-12-24T18:20:20Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
