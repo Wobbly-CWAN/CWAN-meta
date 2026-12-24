@@ -1,0 +1,45 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "ModdingToolkit",
+    "name": "Modding Toolkit",
+    "abstract": "Base library and BepInEx plugin that Wobbly-CWAN mods build on",
+    "author": "Wobbly-CWAN",
+    "version": "0.5.0",
+    "game_version_min": "0.9",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/ModdingToolkit",
+        "repository": "https://github.com/Wobbly-CWAN/ModdingToolkit",
+        "bugtracker": "https://github.com/Wobbly-CWAN/ModdingToolkit/issues"
+    },
+    "tags": [
+        "plugin",
+        "library"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "BepInEx-ConfigurationManager"
+        }
+    ],
+    "install": [
+        {
+            "find": "ModdingToolkit",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/ModdingToolkit/releases/download/v0.5.0/ModdingToolkit-0.5.0.zip",
+    "download_size": 691294,
+    "download_hash": {
+        "sha256": "F00AF995F82DF510C19F62A754DD0AE0F4B21CFBD24B2597AAAEE81E1EB29A83"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 1698584,
+    "release_date": "2026-12-24T15:50:16Z",
+    "x_generated_by": "netkan"
+}
