@@ -1,0 +1,6 @@
+{
+  "spec": 1,
+  "version": "v1.36.5-cwan.8",
+  "whats_new": "Installing several mods at once no longer loses one, and CWAN warns you if a mod turns out to be harmful.",
+  "page": "https://github.com/Wobbly-CWAN/CWAN/releases/latest"
+}
