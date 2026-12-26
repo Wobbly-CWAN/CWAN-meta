@@ -1,6 +1,6 @@
 {
   "spec": 1,
-  "version": "v1.36.5-cwan.8",
-  "whats_new": "Installing several mods at once no longer loses one, and CWAN warns you if a mod turns out to be harmful.",
+  "version": "v1.36.5-cwan.9",
+  "whats_new": "CWAN now warns you before you play a copy whose mods may not load, and backs up your Steam worlds first.",
   "page": "https://github.com/Wobbly-CWAN/CWAN/releases/latest"
 }
