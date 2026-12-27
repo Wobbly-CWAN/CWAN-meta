@@ -1,6 +1,6 @@
 {
   "spec": 1,
-  "version": "v1.36.5-cwan.9",
-  "whats_new": "CWAN now warns you before you play a copy whose mods may not load, and backs up your Steam worlds first.",
+  "version": "v1.36.5-cwan.10",
+  "whats_new": "Mods now work with the Xbox app (Game Pass) version on PC, and trying a failed download again no longer leaves mods out.",
   "page": "https://github.com/Wobbly-CWAN/CWAN/releases/latest"
 }
