@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "HostTools",
+    "name": "Host Tools",
+    "abstract": "Bigger online games and host admin, with players who don't have the mod joining as usual. Up to 16 players, close joins, kick and ban with a message, announcements, staff-only trips, a phone-box wait, time and weather locks, and an audit log. Host only, and only in custom games; the game's own Host button stays vanilla.",
+    "author": "Wobbly-CWAN",
+    "version": "0.2.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/HostTools",
+        "repository": "https://github.com/Wobbly-CWAN/HostTools",
+        "bugtracker": "https://github.com/Wobbly-CWAN/HostTools/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.6.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "HostTools",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/HostTools/releases/download/v0.2.0/HostTools-0.2.0.zip",
+    "download_size": 89225,
+    "download_hash": {
+        "sha256": "DE5F0C742DC85D306DB38849E43C2AC407A7386FA0B118E78FCF1ACA8A69137C"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 213558,
+    "release_date": "2026-12-27T00:21:21Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
