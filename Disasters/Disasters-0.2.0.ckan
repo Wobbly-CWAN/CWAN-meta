@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "Disasters",
+    "name": "Disasters",
+    "abstract": "Tornados, floods and a storm sea for Wobbly Life: they pull in cars and props, and the water comes up over the island. Single player and split screen for now.",
+    "author": "Wobbly-CWAN",
+    "version": "0.2.0",
+    "game_version_min": "0.9",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/Disasters",
+        "repository": "https://github.com/Wobbly-CWAN/Disasters",
+        "bugtracker": "https://github.com/Wobbly-CWAN/Disasters/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.5.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "Disasters",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/Disasters/releases/download/v0.2.0/Disasters-0.2.0.zip",
+    "download_size": 1574399,
+    "download_hash": {
+        "sha256": "D8FD79D8382AB8A841E1F5BEADF5A24942FA61416515162784CFF4DDF8EE5139"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 2146464,
+    "release_date": "2026-12-27T00:06:25Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
