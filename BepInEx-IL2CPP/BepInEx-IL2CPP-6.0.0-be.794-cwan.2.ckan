@@ -1,0 +1,68 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "BepInEx-IL2CPP",
+    "name": "BepInEx 6",
+    "abstract": "Modloader for the PC Game Pass edition (BepInEx 6, IL2CPP), with Wobbly-CWAN's Il2CppInterop fixes. The first start takes about a minute and needs internet once.",
+    "author": [
+        "BepInEx",
+        "Wobbly-CWAN"
+    ],
+    "version": "6.0.0-be.794-cwan.2",
+    "game_version": "any",
+    "license": [
+        "LGPL-2.1",
+        "LGPL-3.0",
+        "MIT",
+        "Apache-2.0"
+    ],
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/BepInEx-IL2CPP",
+        "repository": "https://github.com/Wobbly-CWAN/BepInEx-IL2CPP",
+        "bugtracker": "https://github.com/Wobbly-CWAN/BepInEx-IL2CPP/issues"
+    },
+    "tags": [
+        "plugin",
+        "library"
+    ],
+    "depends": [
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "BepInEx"
+        }
+    ],
+    "install": [
+        {
+            "file": "winhttp.dll",
+            "install_to": "GameRoot"
+        },
+        {
+            "file": "doorstop_config.ini",
+            "install_to": "GameRoot"
+        },
+        {
+            "file": ".doorstop_version",
+            "install_to": "GameRoot"
+        },
+        {
+            "file": "dotnet",
+            "install_to": "GameRoot"
+        },
+        {
+            "file": "BepInEx",
+            "install_to": "GameRoot"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/BepInEx-IL2CPP/releases/download/v6.0.0-be.794-cwan.2/BepInEx-IL2CPP-6.0.0-be.794-cwan.2.zip",
+    "download_size": 40451453,
+    "download_hash": {
+        "sha256": "D83E71B0764E6447CB12CF28E7C5B9B768B29ED09371743D426321D149221E14"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 94105781,
+    "release_date": "2026-12-25T07:24:52Z",
+    "x_generated_by": "netkan"
+}
