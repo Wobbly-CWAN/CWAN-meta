@@ -1,0 +1,43 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "VehicleHandling",
+    "name": "Vehicle Handling",
+    "abstract": "Cars and motorcycles that spin out and tip over less, planes that slow in a climb and glide when they stall, and planes and helicopters you steer without the camera. With settings.",
+    "author": "Wobbly-CWAN",
+    "version": "1.1.0",
+    "game_version": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/VehicleHandling",
+        "repository": "https://github.com/Wobbly-CWAN/VehicleHandling",
+        "bugtracker": "https://github.com/Wobbly-CWAN/VehicleHandling/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.6.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "VehicleHandling",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/VehicleHandling/releases/download/v1.1.0/VehicleHandling-1.1.0.zip",
+    "download_size": 76951,
+    "download_hash": {
+        "sha256": "7DCC56FE7F69CEDC63B0A64E4FF6543872847D3A9F9E9F9B0A741C8D57443051"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 152612,
+    "release_date": "2026-12-27T11:02:49Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
