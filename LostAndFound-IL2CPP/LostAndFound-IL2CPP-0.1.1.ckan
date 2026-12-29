@@ -1,0 +1,48 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "LostAndFound-IL2CPP",
+    "name": "Lost and Found",
+    "abstract": "Artifacts and mission items float instead of sinking. Leave one behind and it goes back to where you found it.",
+    "author": "Wobbly-CWAN",
+    "version": "0.1.1",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/LostAndFound",
+        "repository": "https://github.com/Wobbly-CWAN/LostAndFound",
+        "bugtracker": "https://github.com/Wobbly-CWAN/LostAndFound/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.7.0"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "find": "LostAndFound",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/LostAndFound/releases/download/v0.1.1/LostAndFound-IL2CPP-0.1.1.zip",
+    "download_size": 49322,
+    "download_hash": {
+        "sha256": "5F4E487CEFBBD9148FB0EE7F5BFF5ECF2A4F8813EC78CC1AAADF1D2D73530F24"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 96284,
+    "release_date": "2026-12-29T16:33:40Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
