@@ -1,0 +1,52 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "BuildMode-IL2CPP",
+    "name": "Build Mode",
+    "abstract": "Fly around the island and build. Add walls, roofs, furniture and vehicles, and move, colour or delete things. An early version, for your own local games.",
+    "author": "Wobbly-CWAN",
+    "version": "0.2.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/WorldEditor",
+        "repository": "https://github.com/Wobbly-CWAN/WorldEditor",
+        "bugtracker": "https://github.com/Wobbly-CWAN/WorldEditor/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.7.0"
+        },
+        {
+            "name": "MapOverlay-IL2CPP",
+            "min_version": "0.2.0"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "find": "BuildMode",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/WorldEditor/releases/download/v0.2.0/BuildMode-IL2CPP-0.2.0.zip",
+    "download_size": 449422,
+    "download_hash": {
+        "sha256": "37D24210E0A84EA069177B856DD13C8FF5F6F76873FEE365960CB651E6A90AF5"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 571468,
+    "release_date": "2026-12-29T03:30:08Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
