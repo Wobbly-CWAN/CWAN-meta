@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "WobblyScript",
+    "name": "WobblyScript",
+    "abstract": "Lua script packs for game modes and add-ons, run by the host. Comes with Tag.",
+    "author": "Wobbly-CWAN",
+    "version": "1.0.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/WobblyScript",
+        "repository": "https://github.com/Wobbly-CWAN/WobblyScript",
+        "bugtracker": "https://github.com/Wobbly-CWAN/WobblyScript/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.6.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "WobblyScript",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/WobblyScript/releases/download/v1.0.0/WobblyScript-1.0.0.zip",
+    "download_size": 341161,
+    "download_hash": {
+        "sha256": "E9A8DD25DB89E44F9B30B2B09E10879C16F370A9F7E8929AC828EF60FDBBCE06"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 785659,
+    "release_date": "2026-12-29T23:07:49Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
