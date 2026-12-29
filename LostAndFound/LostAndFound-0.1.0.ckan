@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "LostAndFound",
+    "name": "Lost and Found",
+    "abstract": "Artifacts and mission items float instead of sinking. Leave one behind and it goes back to where you found it.",
+    "author": "Wobbly-CWAN",
+    "version": "0.1.0",
+    "game_version_min": "1.0",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/LostAndFound",
+        "repository": "https://github.com/Wobbly-CWAN/LostAndFound",
+        "bugtracker": "https://github.com/Wobbly-CWAN/LostAndFound/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.7.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "LostAndFound",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/LostAndFound/releases/download/v0.1.0/LostAndFound-0.1.0.zip",
+    "download_size": 45744,
+    "download_hash": {
+        "sha256": "1A7FF4FD6793E23EA7433F700AB215FDFAAB4732EABD302C6C3E9FB159E32B7C"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 90324,
+    "release_date": "2026-12-29T09:42:38Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
