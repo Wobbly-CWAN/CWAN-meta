@@ -23,7 +23,7 @@
         },
         {
             "name": "ModdingToolkit-IL2CPP",
-            "min_version": "0.7.0"
+            "min_version": "0.7.2"
         },
         {
             "name": "WobblyLife-IL2CPP"
