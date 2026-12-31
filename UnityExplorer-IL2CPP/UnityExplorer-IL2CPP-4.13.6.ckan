@@ -1,0 +1,52 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "UnityExplorer-IL2CPP",
+    "name": "UnityExplorer",
+    "abstract": "Look at and change objects in the running game. A tool for mod developers",
+    "description": "UnityExplorer lets you search the objects in the running game, look at their fields and change them, and try C# code in a console. Its window is open when the game starts, and F7 closes and opens it. It can change or delete anything in the running game, and the game may save that. Use it in a world you don't need, because the Game Pass game can't have a second instance. Made by yukieiji, based on sinai-dev's original UnityExplorer.",
+    "author": [
+        "yukieiji",
+        "sinai-dev"
+    ],
+    "version": "4.13.6",
+    "game_version": "any",
+    "license": "GPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/yukieiji/UnityExplorer",
+        "repository": "https://github.com/yukieiji/UnityExplorer",
+        "bugtracker": "https://github.com/yukieiji/UnityExplorer/issues",
+        "discussions": "https://github.com/yukieiji/UnityExplorer/discussions"
+    },
+    "tags": [
+        "plugin",
+        "developer-tool"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.4.10"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "file": "plugins/sinai-dev-UnityExplorer",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/yukieiji/UnityExplorer/releases/download/v4.13.6/UnityExplorer.BepInEx.Unity.IL2CPP.CoreCLR.zip",
+    "download_size": 3433586,
+    "download_hash": {
+        "sha256": "DEE2C456C0120CA90A0DB9D677ABE710B082AD1DD5C1004E956DC545230ECE95"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 4703744,
+    "release_date": "2026-04-30T04:41:14Z",
+    "x_generated_by": "netkan"
+}
