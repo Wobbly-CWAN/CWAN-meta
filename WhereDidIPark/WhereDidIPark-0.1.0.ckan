@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "WhereDidIPark",
+    "name": "Where Did I Park",
+    "abstract": "Press a key to remember a spot, then see how far away it is and which way.",
+    "author": "Wobbly-CWAN",
+    "version": "0.1.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "0BSD",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/WhereDidIPark",
+        "repository": "https://github.com/Wobbly-CWAN/WhereDidIPark",
+        "bugtracker": "https://github.com/Wobbly-CWAN/WhereDidIPark/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.7.2"
+        }
+    ],
+    "install": [
+        {
+            "find": "WhereDidIPark",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/WhereDidIPark/releases/download/v0.1.0/WhereDidIPark-0.1.0.zip",
+    "download_size": 10365,
+    "download_hash": {
+        "sha256": "4A2076C51E8C7070EE9D9FDF0066DD00A77937049C7B6529C964106DEB27F4B0"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 18349,
+    "release_date": "2026-12-31T04:51:38Z",
+    "x_cwan_network": "local",
+    "x_generated_by": "netkan"
+}
