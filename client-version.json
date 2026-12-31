@@ -1,6 +1,6 @@
 {
   "spec": 1,
-  "version": "v1.36.5-cwan.11",
-  "whats_new": "A new mods list with pictures, a queue of changes with one Apply, dark mode and large text.",
+  "version": "v1.36.5-cwan.12",
+  "whats_new": "A backup and a warning if Steam Cloud changes your normal worlds, a clearer Play menu and a new first-start window.",
   "page": "https://github.com/Wobbly-CWAN/CWAN/releases/latest"
 }
