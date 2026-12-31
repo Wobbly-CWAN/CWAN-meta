@@ -1,0 +1,48 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "BuildMode",
+    "name": "Build Mode",
+    "abstract": "Fly around the island, build and paint. Add walls, roofs, furniture and vehicles, and move, paint or delete things. An early version, for your own local games.",
+    "author": "Wobbly-CWAN",
+    "version": "0.3.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/WorldEditor",
+        "repository": "https://github.com/Wobbly-CWAN/WorldEditor",
+        "bugtracker": "https://github.com/Wobbly-CWAN/WorldEditor/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.7.0"
+        },
+        {
+            "name": "MapOverlay",
+            "min_version": "0.3.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "BuildMode",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/WorldEditor/releases/download/v0.3.0/BuildMode-0.3.0.zip",
+    "download_size": 666245,
+    "download_hash": {
+        "sha256": "5E5CA20E97CD0260C984B65AAE693EC3A5A4DA0FF9478B35C77B47BF299FF0A9"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 833744,
+    "release_date": "2026-12-31T02:10:39Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}

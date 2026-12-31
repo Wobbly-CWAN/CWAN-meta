@@ -1,0 +1,48 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "MapOverlay-IL2CPP",
+    "name": "Map Overlay",
+    "abstract": "A helper for Build Mode. It remembers your changes to the island and puts them back when you load the world.",
+    "author": "Wobbly-CWAN",
+    "version": "0.3.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/MapOverlay",
+        "repository": "https://github.com/Wobbly-CWAN/MapOverlay",
+        "bugtracker": "https://github.com/Wobbly-CWAN/MapOverlay/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.7.0"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "find": "MapOverlay",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/MapOverlay/releases/download/v0.3.0/MapOverlay-IL2CPP-0.3.0.zip",
+    "download_size": 619917,
+    "download_hash": {
+        "sha256": "08E7A675E741A3C7628C7B9FDA81E1F850302DB25BF3E8C2E55B8CD402875CBA"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 1780452,
+    "release_date": "2026-12-31T02:08:45Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
