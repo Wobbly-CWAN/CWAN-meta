@@ -1,0 +1,49 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "WobblyScript-IL2CPP",
+    "name": "WobblyScript",
+    "abstract": "Lua script packs for game modes and add-ons, run by the host. Comes with Tag and Vote Kick.",
+    "author": "Wobbly-CWAN",
+    "version": "1.1.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/WobblyScript",
+        "repository": "https://github.com/Wobbly-CWAN/WobblyScript",
+        "bugtracker": "https://github.com/Wobbly-CWAN/WobblyScript/issues",
+        "manual": "https://github.com/Wobbly-CWAN/WobblyScript/tree/HEAD/docs"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.7.2"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "find": "WobblyScript",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/WobblyScript/releases/download/v1.1.0/WobblyScript-IL2CPP-1.1.0.zip",
+    "download_size": 395283,
+    "download_hash": {
+        "sha256": "19973EC7987D5DA249B4D37963BDEAFA19EF2BED4D94D4968E79FCC89981E2F8"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 923285,
+    "release_date": "2026-12-31T03:17:08Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
