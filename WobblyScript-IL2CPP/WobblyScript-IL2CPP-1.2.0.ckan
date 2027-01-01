@@ -30,6 +30,11 @@
             "name": "WobblyLife-IL2CPP"
         }
     ],
+    "suggests": [
+        {
+            "name": "HostTools-IL2CPP"
+        }
+    ],
     "install": [
         {
             "find": "WobblyScript",
