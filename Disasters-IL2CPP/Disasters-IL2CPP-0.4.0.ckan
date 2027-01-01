@@ -1,0 +1,48 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "Disasters-IL2CPP",
+    "name": "Disasters",
+    "abstract": "Tornados, floods, tsunamis, power plant meltdowns and a storm sea for Wobbly Life: they pull in cars and props, put the island under water and cover it in green goo. Single player and split screen for now.",
+    "author": "Wobbly-CWAN",
+    "version": "0.4.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/Disasters",
+        "repository": "https://github.com/Wobbly-CWAN/Disasters",
+        "bugtracker": "https://github.com/Wobbly-CWAN/Disasters/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.5.0"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "find": "Disasters",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/Disasters/releases/download/v0.4.0/Disasters-IL2CPP-0.4.0.zip",
+    "download_size": 2409644,
+    "download_hash": {
+        "sha256": "98F5F58C6AA2D9A5C9E39CD6B2F1218B80D3D68A5693F6D394D8C2F093AE1F3A"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 3598568,
+    "release_date": "2026-12-31T01:08:42Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
