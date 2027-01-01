@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "ModdingToolkit-IL2CPP",
+    "name": "Modding Toolkit",
+    "abstract": "Base library and BepInEx plugin that Wobbly-CWAN mods build on",
+    "author": "Wobbly-CWAN",
+    "version": "0.8.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/ModdingToolkit",
+        "repository": "https://github.com/Wobbly-CWAN/ModdingToolkit",
+        "bugtracker": "https://github.com/Wobbly-CWAN/ModdingToolkit/issues"
+    },
+    "tags": [
+        "plugin",
+        "library"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "find": "ModdingToolkit",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/ModdingToolkit/releases/download/v0.8.0/ModdingToolkit-IL2CPP-0.8.0.zip",
+    "download_size": 1023516,
+    "download_hash": {
+        "sha256": "8541BF32FB27C779EF39BDD01D9F8C7014230F2421BF3DB761615D42132E12A6"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 2530863,
+    "release_date": "2027-01-01T23:14:06Z",
+    "x_generated_by": "netkan"
+}
