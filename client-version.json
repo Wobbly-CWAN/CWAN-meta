@@ -1,6 +1,6 @@
 {
   "spec": 1,
-  "version": "v1.36.5-cwan.12",
-  "whats_new": "A backup and a warning if Steam Cloud changes your normal worlds, a clearer Play menu and a new first-start window.",
+  "version": "v1.36.5-cwan.13",
+  "whats_new": "PC Game Pass: removing all mods no longer deletes script packs you made yourself.",
   "page": "https://github.com/Wobbly-CWAN/CWAN/releases/latest"
 }
