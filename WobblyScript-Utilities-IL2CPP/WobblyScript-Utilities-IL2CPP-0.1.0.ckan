@@ -1,0 +1,53 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "WobblyScript-Utilities-IL2CPP",
+    "name": "WobblyScript-Utilities",
+    "abstract": "Ready-made blocks for WobblyScript scripts, such as a winners' podium and a vote by walking. The host needs it for game modes that use them.",
+    "author": "Wobbly-CWAN",
+    "version": "0.1.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/WobblyScript-Utilities",
+        "repository": "https://github.com/Wobbly-CWAN/WobblyScript-Utilities",
+        "bugtracker": "https://github.com/Wobbly-CWAN/WobblyScript-Utilities/issues",
+        "manual": "https://github.com/Wobbly-CWAN/WobblyScript-Utilities/tree/HEAD/docs"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.7.2"
+        },
+        {
+            "name": "WobblyScript-IL2CPP",
+            "min_version": "1.2.0"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "find": "WobblyScript-Utilities",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/WobblyScript-Utilities/releases/download/v0.1.0/WobblyScript-Utilities-IL2CPP-0.1.0.zip",
+    "download_size": 20924,
+    "download_hash": {
+        "sha256": "3354917ECADE099910B0192F5538F1D40246E1554056B350CC3E0E7DE01B98FB"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 48183,
+    "release_date": "2027-01-01T16:59:33Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
