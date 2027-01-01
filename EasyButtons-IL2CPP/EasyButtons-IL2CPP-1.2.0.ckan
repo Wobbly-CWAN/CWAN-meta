@@ -1,0 +1,48 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "EasyButtons-IL2CPP",
+    "name": "Easy Buttons",
+    "abstract": "Press the red buttons with F (Y on a controller) instead of grabbing them. An outline shows which button F will press. Drivers can open and close the vehicle's door from the seat.",
+    "author": "Wobbly-CWAN",
+    "version": "1.2.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/EasyButtons",
+        "repository": "https://github.com/Wobbly-CWAN/EasyButtons",
+        "bugtracker": "https://github.com/Wobbly-CWAN/EasyButtons/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.4.10"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "find": "EasyButtons",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/EasyButtons/releases/download/v1.2.0/EasyButtons-IL2CPP-1.2.0.zip",
+    "download_size": 29764,
+    "download_hash": {
+        "sha256": "8830D184186C5CF75569A3DE5C36C1B8061E3CC5B0C2BEDD11C23E0BE20DF865"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 61409,
+    "release_date": "2026-12-28T19:27:21Z",
+    "x_cwan_network": "local",
+    "x_generated_by": "netkan"
+}
