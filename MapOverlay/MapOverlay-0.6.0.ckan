@@ -1,0 +1,50 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "MapOverlay",
+    "name": "Map Overlay",
+    "abstract": "For Build Mode, the Map Editor and games. It keeps your changes to the island and loads maps into your world.",
+    "author": "Wobbly-CWAN",
+    "version": "0.6.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/MapOverlay",
+        "repository": "https://github.com/Wobbly-CWAN/MapOverlay",
+        "bugtracker": "https://github.com/Wobbly-CWAN/MapOverlay/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.10.1"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "WobblyScript",
+            "min_version": "1.2.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "MapOverlay",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/MapOverlay/releases/download/v0.6.0/MapOverlay-0.6.0.zip",
+    "download_size": 1184262,
+    "download_hash": {
+        "sha256": "4B0C28E043641212673FE805D19A65BF6C5F01C52735478522F134B99F8CDE00"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 2863108,
+    "release_date": "2027-01-02T13:03:27Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}

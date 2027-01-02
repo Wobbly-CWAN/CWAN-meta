@@ -1,0 +1,54 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "MapEditor",
+    "name": "Map Editor",
+    "abstract": "Make maps in an empty world or on the island. Place, move, rotate, scale and duplicate objects, and save them as map files.",
+    "author": "Wobbly-CWAN",
+    "version": "0.1.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/MapEditor",
+        "repository": "https://github.com/Wobbly-CWAN/MapEditor",
+        "bugtracker": "https://github.com/Wobbly-CWAN/MapEditor/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.10.1"
+        },
+        {
+            "name": "MapOverlay",
+            "min_version": "0.6.0"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "BuildMode",
+            "max_version": "0.5.99"
+        }
+    ],
+    "install": [
+        {
+            "find": "MapEditor",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/MapEditor/releases/download/v0.1.0/MapEditor-0.1.0.zip",
+    "download_size": 177877,
+    "download_hash": {
+        "sha256": "CE21D8EC49E93E90FB88F89CE4879A1F8258DD6A77AB001C0D4F0F6DEA01F9FD"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 368436,
+    "release_date": "2027-01-02T13:06:35Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}

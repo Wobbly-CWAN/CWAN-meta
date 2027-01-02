@@ -1,0 +1,54 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "MapOverlay-IL2CPP",
+    "name": "Map Overlay",
+    "abstract": "For Build Mode, the Map Editor and games. It keeps your changes to the island and loads maps into your world.",
+    "author": "Wobbly-CWAN",
+    "version": "0.6.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/MapOverlay",
+        "repository": "https://github.com/Wobbly-CWAN/MapOverlay",
+        "bugtracker": "https://github.com/Wobbly-CWAN/MapOverlay/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.10.1"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "WobblyScript-IL2CPP",
+            "min_version": "1.2.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "MapOverlay",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/MapOverlay/releases/download/v0.6.0/MapOverlay-IL2CPP-0.6.0.zip",
+    "download_size": 1188951,
+    "download_hash": {
+        "sha256": "045F3EF99737D3BF3BA0B257307E95F9E592C9398CB860CBD7E2DEF7CE5D3CE1"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 2872868,
+    "release_date": "2027-01-02T13:03:27Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}

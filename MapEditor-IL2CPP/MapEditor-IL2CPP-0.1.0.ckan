@@ -1,0 +1,58 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "MapEditor-IL2CPP",
+    "name": "Map Editor",
+    "abstract": "Make maps in an empty world or on the island. Place, move, rotate, scale and duplicate objects, and save them as map files.",
+    "author": "Wobbly-CWAN",
+    "version": "0.1.0",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/MapEditor",
+        "repository": "https://github.com/Wobbly-CWAN/MapEditor",
+        "bugtracker": "https://github.com/Wobbly-CWAN/MapEditor/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.10.1"
+        },
+        {
+            "name": "MapOverlay-IL2CPP",
+            "min_version": "0.6.0"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "BuildMode-IL2CPP",
+            "max_version": "0.5.99"
+        }
+    ],
+    "install": [
+        {
+            "find": "MapEditor",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/MapEditor/releases/download/v0.1.0/MapEditor-IL2CPP-0.1.0.zip",
+    "download_size": 180624,
+    "download_hash": {
+        "sha256": "C65FF15A98263650B6E058F17C6BC0E71F34D982D287849E46CEB9EF67FC8D92"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 373468,
+    "release_date": "2027-01-02T13:06:35Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
