@@ -1,0 +1,63 @@
+{
+    "spec_version": "v1.38",
+    "identifier": "GameMode-Tag",
+    "name": "GameMode-Tag",
+    "abstract": "A game mode for WobblyScript. One player is \"it\". Whoever stays free the longest wins.",
+    "author": "Wobbly-CWAN",
+    "version": "1.2.0",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/GameMode-Tag",
+        "repository": "https://github.com/Wobbly-CWAN/GameMode-Tag",
+        "bugtracker": "https://github.com/Wobbly-CWAN/GameMode-Tag/issues",
+        "manual": "https://github.com/Wobbly-CWAN/GameMode-Tag/tree/HEAD/packs/tag"
+    },
+    "depends": [
+        {
+            "any_of": [
+                {
+                    "name": "WobblyScript",
+                    "min_version": "1.3.0"
+                },
+                {
+                    "name": "WobblyScript-IL2CPP",
+                    "min_version": "1.3.0"
+                }
+            ]
+        },
+        {
+            "any_of": [
+                {
+                    "name": "WobblyScript-Utilities",
+                    "min_version": "0.1.0"
+                },
+                {
+                    "name": "WobblyScript-Utilities-IL2CPP",
+                    "min_version": "0.1.0"
+                }
+            ]
+        }
+    ],
+    "recommends": [
+        {
+            "name": "MapOverlay",
+            "min_version": "0.6.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "tag",
+            "install_to": "CWAN/scripts"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/GameMode-Tag/releases/download/v1.2.0/GameMode-Tag-1.2.0.zip",
+    "download_size": 35896,
+    "download_hash": {
+        "sha256": "513910762EEDD6DBB041DDA255A8B9A23C34BE6DB7C08FF8CAFD7DDCB78F545D"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 109655,
+    "release_date": "2027-01-02T14:51:55Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}

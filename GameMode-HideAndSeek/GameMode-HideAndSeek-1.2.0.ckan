@@ -1,0 +1,63 @@
+{
+    "spec_version": "v1.38",
+    "identifier": "GameMode-HideAndSeek",
+    "name": "GameMode-HideAndSeek",
+    "abstract": "A game mode for WobblyScript. One player seeks, the others hide. Whoever is found helps to seek.",
+    "author": "Wobbly-CWAN",
+    "version": "1.2.0",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/GameMode-HideAndSeek",
+        "repository": "https://github.com/Wobbly-CWAN/GameMode-HideAndSeek",
+        "bugtracker": "https://github.com/Wobbly-CWAN/GameMode-HideAndSeek/issues",
+        "manual": "https://github.com/Wobbly-CWAN/GameMode-HideAndSeek/tree/HEAD/packs/hide-and-seek"
+    },
+    "depends": [
+        {
+            "any_of": [
+                {
+                    "name": "WobblyScript",
+                    "min_version": "1.3.0"
+                },
+                {
+                    "name": "WobblyScript-IL2CPP",
+                    "min_version": "1.3.0"
+                }
+            ]
+        },
+        {
+            "any_of": [
+                {
+                    "name": "WobblyScript-Utilities",
+                    "min_version": "0.1.0"
+                },
+                {
+                    "name": "WobblyScript-Utilities-IL2CPP",
+                    "min_version": "0.1.0"
+                }
+            ]
+        }
+    ],
+    "recommends": [
+        {
+            "name": "MapOverlay",
+            "min_version": "0.6.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "hide-and-seek",
+            "install_to": "CWAN/scripts"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/GameMode-HideAndSeek/releases/download/v1.2.0/GameMode-HideAndSeek-1.2.0.zip",
+    "download_size": 33651,
+    "download_hash": {
+        "sha256": "91F54D0595748BE551BF9E098DE5450D5336A57E7B90B704B23FDC380688E013"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 111293,
+    "release_date": "2027-01-02T14:52:01Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}

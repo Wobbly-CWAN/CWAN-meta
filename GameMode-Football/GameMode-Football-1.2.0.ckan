@@ -1,0 +1,63 @@
+{
+    "spec_version": "v1.38",
+    "identifier": "GameMode-Football",
+    "name": "GameMode-Football",
+    "abstract": "A game mode for WobblyScript. Red against Blue with a big ball, five goals win.",
+    "author": "Wobbly-CWAN",
+    "version": "1.2.0",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/GameMode-Football",
+        "repository": "https://github.com/Wobbly-CWAN/GameMode-Football",
+        "bugtracker": "https://github.com/Wobbly-CWAN/GameMode-Football/issues",
+        "manual": "https://github.com/Wobbly-CWAN/GameMode-Football/tree/HEAD/packs/football"
+    },
+    "depends": [
+        {
+            "any_of": [
+                {
+                    "name": "WobblyScript",
+                    "min_version": "1.3.0"
+                },
+                {
+                    "name": "WobblyScript-IL2CPP",
+                    "min_version": "1.3.0"
+                }
+            ]
+        },
+        {
+            "any_of": [
+                {
+                    "name": "WobblyScript-Utilities",
+                    "min_version": "0.1.0"
+                },
+                {
+                    "name": "WobblyScript-Utilities-IL2CPP",
+                    "min_version": "0.1.0"
+                }
+            ]
+        }
+    ],
+    "recommends": [
+        {
+            "name": "MapOverlay",
+            "min_version": "0.6.0"
+        }
+    ],
+    "install": [
+        {
+            "find": "football",
+            "install_to": "CWAN/scripts"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/GameMode-Football/releases/download/v1.2.0/GameMode-Football-1.2.0.zip",
+    "download_size": 31285,
+    "download_hash": {
+        "sha256": "B104F7B3B21237F8C937EA66E333F83F24EB17B7C04F3007F26E76E08C445DDB"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 98497,
+    "release_date": "2027-01-02T14:51:49Z",
+    "x_cwan_network": "host",
+    "x_generated_by": "netkan"
+}
