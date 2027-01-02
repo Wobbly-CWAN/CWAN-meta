@@ -1,0 +1,44 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "HelicopterDoors",
+    "name": "Helicopter Doors",
+    "abstract": "Close the side doors of the cargo and rescue helicopters, so cargo and patients stay in. Red buttons inside and outside, and C (D-pad Left) for the pilot.",
+    "author": "Wobbly-CWAN",
+    "version": "1.1.0",
+    "game_version_min": "1.1",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/Wobbly-CWAN/HelicopterDoors",
+        "repository": "https://github.com/Wobbly-CWAN/HelicopterDoors",
+        "bugtracker": "https://github.com/Wobbly-CWAN/HelicopterDoors/issues"
+    },
+    "tags": [
+        "plugin"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx"
+        },
+        {
+            "name": "ModdingToolkit",
+            "min_version": "0.4.5"
+        }
+    ],
+    "install": [
+        {
+            "find": "HelicopterDoors",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/Wobbly-CWAN/HelicopterDoors/releases/download/v1.1.0/HelicopterDoors-1.1.0.zip",
+    "download_size": 53240,
+    "download_hash": {
+        "sha256": "114AAE0695EB8F99DF7C17552148C2F76E02C1EDB9755439E012A737C9F8ED54"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 112241,
+    "release_date": "2027-01-02T01:49:34Z",
+    "x_cwan_network": "everyone",
+    "x_generated_by": "netkan"
+}

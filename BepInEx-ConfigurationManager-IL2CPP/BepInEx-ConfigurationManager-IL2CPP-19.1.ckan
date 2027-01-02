@@ -1,0 +1,51 @@
+{
+    "spec_version": "v1.37",
+    "identifier": "BepInEx-ConfigurationManager-IL2CPP",
+    "name": "BepInEx Configuration Manager",
+    "abstract": "In-game editor for BepInEx plugin settings",
+    "description": "Configuration Manager adds a window that lists the settings of your installed mods and lets you change them while the game is running. F1 opens and closes it, and it is used with a mouse and keyboard. In a world, F1 also turns the game's free camera on and off. You can choose another key in the window, in Configuration Manager's own settings. Made by the BepInEx team.",
+    "author": "BepInEx",
+    "version": "19.1",
+    "game_version_min": "1.2",
+    "game_version_max": "1.2",
+    "license": "LGPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/BepInEx/BepInEx.ConfigurationManager",
+        "repository": "https://github.com/BepInEx/BepInEx.ConfigurationManager",
+        "bugtracker": "https://github.com/BepInEx/BepInEx.ConfigurationManager/issues",
+        "manual": "https://github.com/BepInEx/BepInEx.ConfigurationManager/wiki",
+        "discussions": "https://github.com/BepInEx/BepInEx.ConfigurationManager/discussions"
+    },
+    "tags": [
+        "plugin",
+        "config"
+    ],
+    "depends": [
+        {
+            "name": "BepInEx-IL2CPP",
+            "min_version": "6.0.0-be.794-cwan.2"
+        },
+        {
+            "name": "ModdingToolkit-IL2CPP",
+            "min_version": "0.4.10"
+        },
+        {
+            "name": "WobblyLife-IL2CPP"
+        }
+    ],
+    "install": [
+        {
+            "file": "BepInEx/plugins/ConfigurationManager",
+            "install_to": "BepInEx/plugins"
+        }
+    ],
+    "download": "https://github.com/BepInEx/BepInEx.ConfigurationManager/releases/download/v19.1/BepInEx.ConfigurationManager_IL2CPP_v19.1.zip",
+    "download_size": 99935,
+    "download_hash": {
+        "sha256": "D6838B8FB4FCA7DA1425A2822D4F77CBAD571E35C348A8FB6C8990F2C0EA2AAB"
+    },
+    "download_content_type": "application/zip",
+    "install_size": 135418,
+    "release_date": "2026-10-24T00:03:44Z",
+    "x_generated_by": "netkan"
+}
