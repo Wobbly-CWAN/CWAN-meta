@@ -1,6 +1,6 @@
 {
   "spec": 1,
-  "version": "v1.36.5-cwan.13",
-  "whats_new": "PC Game Pass: removing all mods no longer deletes script packs you made yourself.",
+  "version": "v1.36.5-cwan.14",
+  "whats_new": "Ready for script packs, such as game modes. Updates no longer stay in the list after you install them.",
   "page": "https://github.com/Wobbly-CWAN/CWAN/releases/latest"
 }
