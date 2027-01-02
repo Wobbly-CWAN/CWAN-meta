@@ -28,7 +28,14 @@
     ],
     "suggests": [
         {
-            "name": "MapOverlay"
+            "any_of": [
+                {
+                    "name": "MapOverlay"
+                },
+                {
+                    "name": "MapOverlay-IL2CPP"
+                }
+            ]
         }
     ],
     "install": [
