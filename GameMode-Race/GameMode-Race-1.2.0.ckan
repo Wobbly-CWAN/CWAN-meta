@@ -38,8 +38,16 @@
             ]
         },
         {
-            "name": "MapOverlay",
-            "min_version": "0.6.0"
+            "any_of": [
+                {
+                    "name": "MapOverlay",
+                    "min_version": "0.6.0"
+                },
+                {
+                    "name": "MapOverlay-IL2CPP",
+                    "min_version": "0.6.0"
+                }
+            ]
         }
     ],
     "install": [
